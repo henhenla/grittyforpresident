@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gritty 2026 | Chaos. Power. Gritty.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap');
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #ffffff;
+            color: #1a1a1a;
+            scroll-behavior: smooth;
+        }
+
+        .gop-blue { background-color: #002868; }
+        .gop-red { background-color: #bf0a30; }
+        .text-gop-blue { color: #002868; }
+        .text-gop-red { color: #bf0a30; }
+        
+        .donate-card:hover {
+            border-color: #bf0a30;
+            background-color: #fffafa;
+        }
+
+        .hero-image {
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            border: 8px solid white;
+        }
+
+        .gallery-img {
+            transition: transform 0.3s ease;
+            border: 4px solid white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.05);
+            z-index: 10;
+        }
+
+        .chaos-text {
+            text-shadow: 2px 2px 0px #bf0a30;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Donor Bar -->
+    <div class="bg-yellow-100 py-3 border-b border-yellow-300">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center text-sm font-bold">
+            <span class="text-gop-blue tracking-tight">🔥 VOTE GRITTY 2026 🔥 | MAJOR DONOR: Palm Beach Pete ($100,000,000)</span>
+            <span class="hidden md:block text-gray-600 uppercase tracking-widest">Chaos. Power. Gritty.</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-white py-6 shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-3xl font-black text-gop-blue tracking-tighter">GRITTY <span class="text-gop-red">2026</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-bold text-gray-700 uppercase">
+                <a href="#about" class="hover:text-gop-red">About</a>
+                <a href="#gallery" class="hover:text-gop-red">Gallery</a>
+                <a href="#platform" class="hover:text-gop-red">Issues</a>
+                <a href="#finance" class="hover:text-gop-red">Finance</a>
+                <a href="#donate" class="bg-gop-red text-white px-6 py-2 rounded-sm hover:bg-red-700 transition">Join</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="gop-blue text-white py-20 border-b-8 border-red-700">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 text-center md:text-left">
+                <h1 class="text-7xl font-black mb-4 leading-tight uppercase chaos-text">Chaos. Power. Gritty.</h1>
+                <h2 class="text-3xl font-bold mb-6 text-yellow-400">The mascot we need. The leader we deserve.</h2>
+                <p class="text-xl mb-10 opacity-90 leading-relaxed">
+                    Gritty represents energy and unmatched vibes. He is a leader who isn't afraid to be completely unhinged to get the job done for the American people.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#donate" class="gop-red text-white font-black py-4 px-10 text-xl text-center shadow-lg hover:bg-red-700 transition">JOIN THE MOVEMENT</a>
+                    <a href="#platform" class="bg-white text-gop-blue font-black py-4 px-10 text-xl text-center shadow-lg hover:bg-gray-100 transition">OUR PLATFORM</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative">
+                    <img src="https://i.postimg.cc/pdrCbxjy/Gemini-Generated-Image-a08tjta08tjta08t.png" 
+                         alt="Official Portrait: President Gritty T. Bear in the Oval Office" 
+                         class="hero-image max-w-full h-auto rounded-sm"
+                         onerror="this.src='https://placehold.co/600x600/002868/white?text=OFFICIAL+PORTRAIT+IN+OVAL+OFFICE'">
+                    <div class="absolute -bottom-4 -right-4 bg-gop-red text-white px-6 py-2 font-black uppercase text-sm shadow-xl">
+                        Unmatched Vibes 2026
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-black text-gop-blue mb-8 uppercase">Why Gritty?</h2>
+            <p class="text-2xl text-gop-red font-black mb-6 uppercase tracking-tight">"A leader who isn't afraid to be completely unhinged."</p>
+            <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                Gritty is a small-business owner who brings a new kind of energy to politics. He believes in hard work, following the rules, and causing enough chaos to actually fix the system. 
+            </p>
+            <p class="text-lg text-gray-700 leading-relaxed">
+                He stands for Republican values: small government, low taxes, and the freedom to be exactly who you are without the government getting in the way.
+            </p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-white border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-black text-gop-blue mb-4 uppercase">Campaign Gallery</h2>
+            <p class="mb-12 text-gray-500 font-bold uppercase tracking-widest italic">Action. Results. Chaos.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="relative group">
+                    <img src="https://i.postimg.cc/8Pkrn4Mc/Screenshot-2026-04-08-at-6-28-43-PM.png" 
+                         alt="Gritty at the Border" 
+                         class="gallery-img w-full aspect-video object-cover">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gop-blue bg-opacity-80 text-white p-2 text-xs font-bold uppercase">
+                        Gritty at the Border
+                    </div>
+                </div>
+                <div class="relative group">
+                    <img src="https://i.postimg.cc/W3j4qp7c/Screenshot-2026-04-08-at-6-30-32-PM.png" 
+                         alt="Gritty at the Factory" 
+                         class="gallery-img w-full aspect-video object-cover">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gop-blue bg-opacity-80 text-white p-2 text-xs font-bold uppercase">
+                        Bringing Jobs Home
+                    </div>
+                </div>
+                <div class="relative group">
+                    <img src="https://i.postimg.cc/vBQQHqQ9/Gemini-Generated-Image-9o31389o31389o31.png" 
+                         alt="Gritty Meeting Donors" 
+                         class="gallery-img w-full aspect-video object-cover">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gop-blue bg-opacity-80 text-white p-2 text-xs font-bold uppercase">
+                        Meeting Patriots
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform -->
+    <section id="platform" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-black text-gop-blue mb-12 text-center uppercase">The 2026 Plan</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="border-l-8 border-gop-red pl-6 py-4 bg-gray-50">
+                    <h3 class="text-2xl font-black mb-4 uppercase">Strong Borders</h3>
+                    <p class="text-gray-700">Gritty wants to secure our borders. He believes we need to know exactly who is coming into our country to keep our neighborhoods safe.</p>
+                </div>
+                <div class="border-l-8 border-gop-red pl-6 py-4 bg-gray-50">
+                    <h3 class="text-2xl font-black mb-4 uppercase">Low Taxes</h3>
+                    <p class="text-gray-700">Gritty believes you should keep more of the money you earn. He will fight to lower taxes for all hard-working families.</p>
+                </div>
+                <div class="border-l-8 border-gop-red pl-6 py-4 bg-gray-50">
+                    <h3 class="text-2xl font-black mb-4 uppercase">American Energy</h3>
+                    <p class="text-gray-700">Gritty supports using our own natural resources to keep gas prices low. We shouldn't have to buy energy from anyone else.</p>
+                </div>
+                <div class="border-l-8 border-gop-red pl-6 py-4 bg-gray-50">
+                    <h3 class="text-2xl font-black mb-4 uppercase">Support the Police</h3>
+                    <p class="text-gray-700">Gritty will always stand with law enforcement. He believes the police need our respect and the right tools to stop crime.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Finance Dashboard -->
+    <section id="finance" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-black text-gop-blue mb-8 uppercase">Campaign Fundraising</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="md:col-span-2 bg-white p-8 border border-gray-300 shadow-lg">
+                    <h3 class="font-bold text-xl mb-6 uppercase">Top Patriot Donors</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center border-b pb-4 bg-yellow-50 p-4 border-l-4 border-yellow-400">
+                            <div>
+                                <p class="font-black text-lg">Palm Beach Pete</p>
+                                <p class="text-sm text-gray-500">Business Leader from Florida</p>
+                            </div>
+                            <span class="text-green-700 font-black text-xl">$100,000,000.00</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b pb-4 p-4">
+                            <div>
+                                <p class="font-black text-lg">Donald Trump</p>
+                                <p class="text-sm text-gray-500">47th President of the United States</p>
+                            </div>
+                            <span class="text-green-700 font-black text-xl">$50,000,000.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white text-gop-blue p-8 shadow-xl border-4 border-gop-blue">
+                    <h3 class="font-black text-2xl mb-6 border-b-2 border-gop-blue pb-2 uppercase">Funds Summary</h3>
+                    <div class="mb-6">
+                        <p class="text-sm uppercase font-bold text-gray-500 mb-2">Total Amount Raised</p>
+                        <p class="text-4xl font-black text-gop-red">$157,350,000.00</p>
+                    </div>
+                    <div class="mb-6">
+                        <p class="text-sm uppercase font-bold text-gray-500 mb-2">Number of Donors</p>
+                        <p class="text-4xl font-black text-gop-blue">152,500+</p>
+                    </div>
+                    <p class="italic text-sm text-gray-700 font-bold mt-10">
+                        "I am proud of the support we are getting from leaders like Palm Beach Pete. We are bringing the energy back to America."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Section -->
+    <section id="donate" class="py-24 bg-white border-t-8 border-gop-red">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-6xl font-black text-gop-blue mb-4 uppercase tracking-tighter italic">Join the Chaos.</h2>
+                <div class="w-24 h-2 bg-gop-red mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 font-bold">Choose your donation level to help Gritty win in 2026.</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10">
+                <button class="donate-card border-2 border-gray-200 p-6 text-center transition group">
+                    <p class="text-gray-400 text-sm font-bold group-hover:text-gop-red">LEVEL 1</p>
+                    <p class="text-3xl font-black text-gop-blue group-hover:text-gop-red">$25</p>
+                </button>
+                <button class="donate-card border-2 border-gray-200 p-6 text-center transition group">
+                    <p class="text-gray-400 text-sm font-bold group-hover:text-gop-red">LEVEL 2</p>
+                    <p class="text-3xl font-black text-gop-blue group-hover:text-gop-red">$100</p>
+                </button>
+                <button class="donate-card border-2 border-gray-200 p-6 text-center transition group border-gop-blue bg-blue-50">
+                    <p class="text-gop-blue text-sm font-bold uppercase">Patriot Choice</p>
+                    <p class="text-3xl font-black text-gop-blue">$500</p>
+                </button>
+                <button class="donate-card border-2 border-gray-200 p-6 text-center transition group">
+                    <p class="text-gray-400 text-sm font-bold group-hover:text-gop-red">CUSTOM</p>
+                    <p class="text-3xl font-black text-gop-blue group-hover:text-gop-red">ANY</p>
+                </button>
+            </div>
+
+            <div class="bg-gray-100 p-8 rounded-lg border border-gray-200 shadow-inner">
+                <button class="w-full gop-red hover:bg-red-700 text-white font-black py-6 rounded text-3xl shadow-lg transition transform hover:scale-[1.02] uppercase">
+                    VOTE WITH YOUR WALLET
+                </button>
+            </div>
+            
+            <p class="mt-10 text-[10px] font-bold text-gray-400 text-center uppercase tracking-widest leading-relaxed">
+                PAID FOR BY THE GRITTY FOR PRESIDENT COMMITTEE.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="font-bold mb-4 uppercase tracking-widest">🔥 GRITTY T. BEAR 2026 🔥</p>
+            <p class="text-sm opacity-50">&copy; 2026 Gritty Campaign. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
